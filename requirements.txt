@@ -1,0 +1,5 @@
+# This file lists the Python dependencies for the project.
+# To install the dependencies, run the following command in your terminal:
+#pip install -r requirements.txt
+
+yt-dlp
